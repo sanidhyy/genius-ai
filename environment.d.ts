@@ -4,7 +4,7 @@ export {};
 declare global {
   namespace NodeJS {
     interface ProcessEnv {
-      // aiven database url
+      // neon database url
       DATABASE_URL: string;
 
       // stripe api/webhook secret key
