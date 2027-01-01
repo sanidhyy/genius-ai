@@ -55,7 +55,7 @@
     "eslint-config-next": "16.4.6",
     "postcss": "^8",
     "prisma": "^7.10.0",
-    "tailwindcss": "^4.3.4",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "author": {
